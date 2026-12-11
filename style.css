@@ -1,0 +1,431 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #0b1120;
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 25px 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 65px;
+}
+
+.navbar h2 {
+    color: #58a6ff;
+    font-size: 22px;
+}
+
+.navbar span {
+    color: #8998ad;
+    font-size: 13px;
+}
+
+/* Welcome section */
+
+.welcome-section {
+    text-align: center;
+    max-width: 750px;
+    margin: auto;
+}
+
+.github-icon {
+    width: 75px;
+    height: 75px;
+    border-radius: 22px;
+    background: #172943;
+    border: 1px solid #294c78;
+    color: #58a6ff;
+    font-size: 48px;
+    margin: 0 auto 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.welcome-section h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.welcome-section > p {
+    color: #9baec6;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+/* Search */
+
+.search-box {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 17px;
+    background: #151f32;
+    border: 1px solid #2b3d58;
+    border-radius: 12px;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #58a6ff;
+}
+
+.search-box button {
+    padding: 15px 30px;
+    background: #2383e2;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #0969da;
+    transform: translateY(-2px);
+}
+
+/* Example usernames */
+
+.examples {
+    color: #9baec6;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+.example-btn {
+    background: #172943;
+    color: #58a6ff;
+    border: 1px solid #294c78;
+    padding: 7px 13px;
+    margin: 5px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.example-btn:hover {
+    background: #23446b;
+}
+
+/* Loading and error */
+
+#loading {
+    text-align: center;
+    color: #58a6ff;
+    margin: 20px;
+}
+
+#error {
+    text-align: center;
+    color: #ff7777;
+    margin: 20px;
+}
+
+/* Empty state */
+
+.empty-state {
+    text-align: center;
+    padding: 35px 20px;
+    background: #111c2e;
+    border: 1px solid #26364f;
+    border-radius: 18px;
+    margin-top: 25px;
+}
+
+.empty-icon {
+    font-size: 40px;
+    color: #58a6ff;
+    margin-bottom: 15px;
+}
+
+.empty-state h2 {
+    margin-bottom: 10px;
+}
+
+.empty-state p {
+    color: #9baec6;
+    line-height: 1.6;
+}
+
+/* Profile card */
+
+.profile-card {
+    background: #151f32;
+    border: 1px solid #2b3d58;
+    border-radius: 20px;
+    padding: 35px 25px;
+    text-align: center;
+    margin: 25px auto;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+    animation: fadeIn 0.5s ease;
+}
+
+.profile-card img {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    border: 4px solid #58a6ff;
+    object-fit: cover;
+    margin-bottom: 18px;
+}
+
+.profile-card h2 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.username {
+    color: #58a6ff;
+    margin-bottom: 15px;
+}
+
+.bio {
+    color: #aab4c5;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.location {
+    color: #9baec6;
+    margin-bottom: 25px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid #2b3d58;
+    border-bottom: 1px solid #2b3d58;
+    padding: 22px 0;
+    margin: 25px 0;
+    gap: 10px;
+}
+
+.stats h3 {
+    font-size: 25px;
+    color: #58a6ff;
+    margin-bottom: 7px;
+}
+
+.stats p {
+    color: #aab4c5;
+    font-size: 14px;
+}
+
+.profile-card a {
+    display: inline-block;
+    background: #2383e2;
+    color: white;
+    padding: 13px 24px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.profile-card a:hover {
+    background: #0969da;
+    transform: translateY(-2px);
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    color: #71839c;
+    font-size: 13px;
+    line-height: 2;
+    margin-top: 65px;
+    padding: 20px;
+    border-top: 1px solid #26364f;
+}
+
+/* Animation */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile responsive */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 15px;
+    }
+
+    .navbar {
+        margin-bottom: 45px;
+    }
+
+    .navbar h2 {
+        font-size: 18px;
+    }
+
+    .navbar span {
+        font-size: 11px;
+    }
+
+    .welcome-section h1 {
+        font-size: 27px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+
+    .profile-card {
+        padding: 25px 15px;
+    }
+
+    .stats h3 {
+        font-size: 20px;
+    }
+
+    .stats p {
+        font-size: 12px;
+    }
+}
+
+/* FINAL LAYOUT FIX */
+
+body {
+    width: 100%;
+    padding: 25px 20px;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 65px;
+}
+
+.welcome-section {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.welcome-section h1 {
+    font-size: clamp(25px, 5vw, 36px);
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.welcome-section > p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #9baec6;
+    line-height: 1.7;
+}
+
+.search-box {
+    width: 100%;
+    display: flex;
+    gap: 12px;
+}
+
+.search-box input {
+    width: 100%;
+    min-width: 0;
+}
+
+.examples {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 25px 0 35px;
+}
+
+.example-btn {
+    background: #172943;
+    color: #58a6ff;
+    border: 1px solid #294c78;
+    padding: 9px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.example-btn:hover {
+    background: #23446b;
+}
+
+.empty-state {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 40px 20px;
+}
+
+footer {
+    margin-top: 60px;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        gap: 10px;
+        margin-bottom: 45px;
+    }
+
+    .navbar span {
+        text-align: right;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+}

@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Profile Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <nav class="navbar">
+            <h2>⌘ GitHub Explorer</h2>
+            <span>Developer Search Tool</span>
+        </nav>
+
+        <section class="welcome-section">
+            <div class="github-icon">⌘</div>
+
+            <h1>Explore the World of Developers</h1>
+
+            <p>
+                Discover GitHub profiles, explore projects
+                and connect with developers around the world.
+            </p>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter GitHub username..."
+                    autocomplete="off"
+                >
+                <button id="searchBtn">Search</button>
+            </div>
+
+            <div class="examples">
+                <span>Try searching:</span>
+                <button class="example-btn" data-user="torvalds">torvalds</button>
+                <button class="example-btn" data-user="octocat">octocat</button>
+                <button class="example-btn" data-user="gaearon">gaearon</button>
+            </div>
+        </section>
+
+        <p id="loading"></p>
+        <p id="error"></p>
+
+        <section id="profile">
+            <div class="empty-state">
+                <div class="empty-icon">⌘</div>
+                <h2>Ready to Explore?</h2>
+                <p>Enter a GitHub username above to discover their profile.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Built with HTML, CSS, JavaScript & GitHub API</p>
+            <p>GitHub Profile Explorer | Web Development Project</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
